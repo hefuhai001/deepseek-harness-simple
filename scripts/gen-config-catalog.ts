@@ -24,7 +24,7 @@ import {
   renderGeneratedRegion,
   translationPairSourcePredicate,
 } from './translation-pairing.ts'
-import { githubSlug } from './verify-md-links.ts'
+import { githubSlug } from './markdown-slug.ts'
 
 const root = resolve(import.meta.dirname, '..')
 const PATHS = translationPairPaths('docs/config-catalog.md')

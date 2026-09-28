@@ -1,6 +1,6 @@
 /** Readable, linked persistence schemas rendered from the fingerprint inventory. */
 
-import { githubSlug } from './verify-md-links.ts'
+import { githubSlug } from './markdown-slug.ts'
 import { persistenceCatalogText, type PersistenceCatalogLocale } from './persistence-catalog-text.ts'
 import { sourceKindGroups } from './persistence-source-policy.ts'
 import {

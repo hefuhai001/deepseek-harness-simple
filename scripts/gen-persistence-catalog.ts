@@ -8,7 +8,7 @@
 
 import { readFileSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
-import { githubSlug } from './verify-md-links.ts'
+import { githubSlug } from './markdown-slug.ts'
 import {
   annotateSurface, collectEventEnvelopeTypes, collectLogEvents, collectSurfaceEventTypes,
   type AnnotatedLogEventEntry, type EventEnvelopeTypeEntry,
