@@ -10,6 +10,10 @@ packages:
 
 overrides:
   'extract-zip>yauzl': '3.4.0'
+  # One copy of the micromark type vocabulary: mdast/micromark consumers pass
+  # Extension values across package boundaries, so two type identities make the
+  # ui-primitives markdown parse call unassignable under exactOptionalPropertyTypes.
+  'micromark-util-types': '2.0.3'
   '@deepseek-ai/cosmokit': 'link:vendor/cosmokit'
   '@deepseek-ai/schemastery': 'link:vendor/schemastery'
 
